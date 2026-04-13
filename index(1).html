@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>MC Visuart – Arquivos para Estamparia, Bordado, Gráfica e Muito Mais</title>
+<meta name="description" content="Precisa de arquivo para estampar camisa, bordar uniforme, fazer cartão de visita ou qualquer material gráfico? A MC Visuart cria e entrega o arquivo pronto para levar na gráfica. Rápido, profissional e acessível."/>
+<meta name="keywords" content="arquivo para estamparia, vetor para bordado, arte para gráfica, arquivo para camisa, uniforme empresa arquivo, cartão de visita arte, comunicação visual, arquivo ai eps pdf"/>
+<meta name="google-site-verification" content="ADVcAr6h2aweqjSPCR-S7DbNhDfF_i75T1UoBhYQfOc" />
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,600;0,800;1,300&display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --azul: #0077C8;
+    --azul-escuro: #004f8b;
+    --ciano: #00AEEF;
+    --magenta: #EC008C;
+    --amarelo: #FFF200;
+    --preto: #1a1a1a;
+    --cinza-bg: #f2f4f7;
+    --branco: #ffffff;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Barlow', sans-serif;
+    background: var(--branco);
+    color: var(--preto);
+    overflow-x: hidden;
+  }
+
+  /* ─── NAVBAR ─── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 5vw;
+    height: 64px;
+    background: rgba(255,255,255,0.97);
+    box-shadow: 0 2px 18px rgba(0,119,200,0.10);
+    backdrop-filter: blur(8px);
+  }
+  .nav-logo {
+    display: flex; align-items: center; gap: 10px;
+  }
+  .nav-logo .mc {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2rem;
+    color: var(--preto);
+    letter-spacing: 1px;
+    line-height: 1;
+  }
+  .nav-logo .mc span { color: var(--azul); }
+  .nav-logo small {
+    font-size: 0.65rem;
+    color: #666;
+    font-weight: 300;
+    letter-spacing: 0.05em;
+    display: block;
+    line-height: 1.2;
+  }
+  nav a {
+    color: var(--preto); text-decoration: none;
+    font-weight: 600; font-size: 0.85rem;
+    letter-spacing: 0.06em; text-transform: uppercase;
+    margin-left: 28px;
+    transition: color 0.2s;
+  }
+  nav a:hover { color: var(--azul); }
+  .nav-links { display: flex; align-items: center; }
+  .btn-nav {
+    margin-left: 28px;
+    background: var(--azul);
+    color: #fff !important;
+    padding: 8px 20px;
+    border-radius: 30px;
+    font-size: 0.82rem !important;
+    transition: background 0.2s, transform 0.2s !important;
+  }
+  .btn-nav:hover { background: var(--azul-escuro) !important; transform: translateY(-1px); }
+
+  /* ─── HERO ─── */
+  .hero {
+    min-height: 100vh;
+    display: flex; align-items: center;
+    padding: 100px 5vw 60px;
+    background: linear-gradient(135deg, #e8f4ff 0%, #f5f8ff 60%, #fff0f8 100%);
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute; right: -80px; top: -80px;
+    width: 500px; height: 500px;
+    background: radial-gradient(circle, rgba(0,174,239,0.13) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+  .hero::after {
+    content: '';
+    position: absolute; left: -40px; bottom: -60px;
+    width: 350px; height: 350px;
+    background: radial-gradient(circle, rgba(236,0,140,0.07) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+  .hero-inner {
+    max-width: 1200px; margin: 0 auto;
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 60px; align-items: center;
+    position: relative; z-index: 2;
+  }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(0,119,200,0.08);
+    border: 1px solid rgba(0,119,200,0.2);
+    color: var(--azul);
+    font-size: 0.75rem; font-weight: 700;
+    letter-spacing: 0.12em; text-transform: uppercase;
+    padding: 6px 14px; border-radius: 30px;
+    margin-bottom: 24px;
+    animation: fadeUp 0.6s ease both;
+  }
+  .hero-badge::before { content: '●'; font-size: 0.5rem; color: var(--ciano); }
+  h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(2.6rem, 5vw, 4.2rem);
+    line-height: 1.0;
+    letter-spacing: 1px;
+    color: var(--preto);
+    animation: fadeUp 0.7s 0.1s ease both;
+  }
+  h1 .destaque { color: var(--azul); }
+  h1 .destaque2 { color: var(--magenta); }
+  .hero-sub {
+    margin-top: 20px;
+    font-size: 1.1rem; font-weight: 300;
+    line-height: 1.7; color: #444;
+    max-width: 480px;
+    animation: fadeUp 0.7s 0.2s ease both;
+  }
+  .hero-tags {
+    display: flex; flex-wrap: wrap; gap: 8px;
+    margin-top: 22px;
+    animation: fadeUp 0.7s 0.3s ease both;
+  }
+  .tag {
+    background: #fff;
+    border: 1.5px solid rgba(0,119,200,0.2);
+    color: var(--azul-escuro);
+    font-size: 0.78rem; font-weight: 600;
+    padding: 5px 13px; border-radius: 20px;
+    letter-spacing: 0.03em;
+  }
+  .hero-ctas {
+    display: flex; gap: 14px; flex-wrap: wrap;
+    margin-top: 32px;
+    animation: fadeUp 0.7s 0.4s ease both;
+  }
+  .btn-primary {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: var(--azul);
+    color: #fff;
+    font-family: 'Barlow', sans-serif;
+    font-weight: 800; font-size: 0.95rem;
+    letter-spacing: 0.05em; text-transform: uppercase;
+    padding: 14px 28px; border-radius: 50px;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 6px 24px rgba(0,119,200,0.25);
+  }
+  .btn-primary:hover { background: var(--azul-escuro); transform: translateY(-2px); box-shadow: 0 10px 30px rgba(0,119,200,0.35); }
+  .btn-wpp {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: #25D366;
+    color: #fff;
+    font-family: 'Barlow', sans-serif;
+    font-weight: 800; font-size: 0.95rem;
+    letter-spacing: 0.05em; text-transform: uppercase;
+    padding: 14px 28px; border-radius: 50px;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 6px 24px rgba(37,211,102,0.25);
+  }
+  .btn-wpp:hover { background: #1ebe5a; transform: translateY(-2px); }
+  .wpp-icon { width: 20px; height: 20px; fill: #fff; }
+
+  /* Hero visual */
+  .hero-visual {
+    display: flex; align-items: center; justify-content: center;
+    animation: fadeUp 0.8s 0.3s ease both;
+  }
+  .circle-visual {
+    position: relative;
+    width: 380px; height: 380px;
+  }
+  .circle-bg {
+    width: 100%; height: 100%;
+    border-radius: 50%;
+    background: conic-gradient(var(--ciano) 0deg 90deg, var(--magenta) 90deg 180deg, var(--amarelo) 180deg 270deg, var(--preto) 270deg 360deg);
+    opacity: 0.12;
+    animation: spin 20s linear infinite;
+  }
+  .circle-inner {
+    position: absolute; inset: 20px;
+    background: #fff;
+    border-radius: 50%;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.10);
+  }
+  .brand-logo-big {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 4.5rem;
+    line-height: 1;
+    color: var(--preto);
+    letter-spacing: 2px;
+  }
+  .brand-logo-big span { color: var(--azul); }
+  .brand-sub-big {
+    font-size: 0.7rem; font-weight: 700;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    color: #999; margin-top: 4px;
+  }
+  .cmyk-dots {
+    display: flex; gap: 8px; margin-top: 14px;
+  }
+  .cmyk-dots span {
+    width: 16px; height: 16px; border-radius: 50%;
+  }
+  .floating-icon {
+    position: absolute;
+    background: #fff;
+    border-radius: 50%;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.12);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.5rem;
+    animation: float 3s ease-in-out infinite;
+  }
+  .fi1 { width: 56px; height: 56px; top: 0; left: 50%; transform: translateX(-50%); animation-delay: 0s; }
+  .fi2 { width: 50px; height: 50px; top: 20%; right: -10px; animation-delay: 0.5s; }
+  .fi3 { width: 50px; height: 50px; bottom: 20%; right: -10px; animation-delay: 1s; }
+  .fi4 { width: 56px; height: 56px; bottom: 0; left: 50%; transform: translateX(-50%); animation-delay: 1.5s; }
+  .fi5 { width: 50px; height: 50px; bottom: 20%; left: -10px; animation-delay: 2s; }
+  .fi6 { width: 50px; height: 50px; top: 20%; left: -10px; animation-delay: 0.8s; }
+
+  /* ─── COMO FUNCIONA ─── */
+  .como {
+    background: var(--preto);
+    padding: 80px 5vw;
+    position: relative; overflow: hidden;
+  }
+  .como::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--ciano), var(--magenta), var(--amarelo), var(--azul));
+  }
+  .section-label {
+    font-size: 0.72rem; font-weight: 800;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--ciano);
+    margin-bottom: 12px;
+    display: block;
+  }
+  .section-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    letter-spacing: 1px;
+    color: var(--branco);
+    margin-bottom: 48px;
+    max-width: 600px;
+  }
+  .steps {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 28px; max-width: 1100px; margin: 0 auto;
+  }
+  .step {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 16px;
+    padding: 32px 24px;
+    position: relative;
+    transition: background 0.3s, transform 0.3s;
+  }
+  .step:hover { background: rgba(255,255,255,0.07); transform: translateY(-4px); }
+  .step-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 4rem; color: rgba(255,255,255,0.06);
+    position: absolute; top: 12px; right: 20px;
+    line-height: 1;
+  }
+  .step-icon { font-size: 2rem; margin-bottom: 16px; display: block; }
+  .step h3 {
+    font-weight: 800; font-size: 1rem;
+    color: var(--branco); margin-bottom: 8px;
+    text-transform: uppercase; letter-spacing: 0.05em;
+  }
+  .step p { font-size: 0.88rem; color: rgba(255,255,255,0.55); line-height: 1.65; font-weight: 300; }
+
+  /* ─── SERVIÇOS ─── */
+  .servicos {
+    padding: 90px 5vw;
+    background: var(--cinza-bg);
+  }
+  .section-title-dark {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    letter-spacing: 1px;
+    color: var(--preto);
+    margin-bottom: 48px;
+    max-width: 700px;
+  }
+  .servicos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px; max-width: 1100px; margin: 0 auto;
+  }
+  .card {
+    background: var(--branco);
+    border-radius: 18px;
+    padding: 32px 24px;
+    text-align: center;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.06);
+    transition: transform 0.25s, box-shadow 0.25s;
+    position: relative; overflow: hidden;
+  }
+  .card::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0; height: 3px;
+    background: linear-gradient(90deg, var(--azul), var(--ciano));
+    transform: scaleX(0); transform-origin: left;
+    transition: transform 0.3s;
+  }
+  .card:hover::before { transform: scaleX(1); }
+  .card:hover { transform: translateY(-6px); box-shadow: 0 12px 40px rgba(0,119,200,0.12); }
+  .card-icon { font-size: 2.5rem; margin-bottom: 14px; display: block; }
+  .card h3 { font-weight: 800; font-size: 0.95rem; color: var(--preto); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 8px; }
+  .card p { font-size: 0.82rem; color: #777; line-height: 1.6; font-weight: 300; }
+  .card-btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    margin-top: 16px;
+    background: var(--azul);
+    color: #fff;
+    font-family: 'Barlow', sans-serif;
+    font-weight: 700; font-size: 0.78rem;
+    letter-spacing: 0.06em; text-transform: uppercase;
+    padding: 9px 18px; border-radius: 30px;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.2s;
+  }
+  .card-btn:hover { background: var(--azul-escuro); transform: translateY(-2px); }
+
+  /* ─── POR QUE ─── */
+  .porque {
+    padding: 90px 5vw;
+    background: var(--branco);
+  }
+  .porque-inner {
+    max-width: 1100px; margin: 0 auto;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;
+  }
+  .porque-list { list-style: none; display: flex; flex-direction: column; gap: 20px; }
+  .porque-list li {
+    display: flex; gap: 16px; align-items: flex-start;
+  }
+  .check-icon {
+    min-width: 36px; height: 36px;
+    background: linear-gradient(135deg, var(--azul), var(--ciano));
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    color: #fff; font-size: 1rem;
+  }
+  .porque-list li strong { font-size: 0.95rem; font-weight: 800; display: block; margin-bottom: 2px; }
+  .porque-list li span { font-size: 0.85rem; color: #666; font-weight: 300; line-height: 1.6; }
+  .stat-box {
+    background: linear-gradient(135deg, var(--azul) 0%, var(--azul-escuro) 100%);
+    border-radius: 24px;
+    padding: 48px 36px;
+    display: flex; flex-direction: column; gap: 30px;
+  }
+  .stat { text-align: center; }
+  .stat-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3.5rem; color: var(--branco);
+    line-height: 1; display: block;
+  }
+  .stat-label { font-size: 0.8rem; color: rgba(255,255,255,0.65); letter-spacing: 0.08em; font-weight: 300; }
+  .stat-divider { height: 1px; background: rgba(255,255,255,0.1); }
+
+  /* ─── PEDIDO / FORMULÁRIO ─── */
+  .pedido {
+    padding: 90px 5vw;
+    background: linear-gradient(135deg, #e8f4ff 0%, #f5f8ff 100%);
+  }
+  .pedido-inner {
+    max-width: 700px; margin: 0 auto;
+    background: var(--branco);
+    border-radius: 24px;
+    box-shadow: 0 8px 50px rgba(0,119,200,0.10);
+    padding: 48px;
+  }
+  .pedido h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.2rem; letter-spacing: 1px;
+    color: var(--preto); margin-bottom: 8px;
+  }
+  .pedido > .pedido-inner > p { font-size: 0.88rem; color: #888; margin-bottom: 30px; font-weight: 300; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+  label { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #555; }
+  input, select, textarea {
+    border: 1.5px solid #e0e4ee;
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-family: 'Barlow', sans-serif;
+    font-size: 0.9rem; color: var(--preto);
+    background: #fafbff;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    outline: none;
+  }
+  input:focus, select:focus, textarea:focus {
+    border-color: var(--azul);
+    box-shadow: 0 0 0 3px rgba(0,119,200,0.10);
+  }
+  textarea { resize: vertical; min-height: 100px; }
+  .btn-submit {
+    width: 100%;
+    background: var(--azul);
+    color: #fff;
+    font-family: 'Barlow', sans-serif;
+    font-weight: 800; font-size: 1rem;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    padding: 16px;
+    border-radius: 50px;
+    border: none; cursor: pointer;
+    margin-top: 8px;
+    transition: background 0.2s, transform 0.2s;
+  }
+  .btn-submit:hover { background: var(--azul-escuro); transform: translateY(-2px); }
+  .form-note { text-align: center; font-size: 0.75rem; color: #aaa; margin-top: 12px; font-weight: 300; }
+
+  /* ─── FOOTER ─── */
+  footer {
+    background: var(--preto);
+    padding: 50px 5vw 30px;
+    text-align: center;
+  }
+  .footer-logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.2rem; color: var(--branco); letter-spacing: 2px;
+    margin-bottom: 4px;
+  }
+  .footer-logo span { color: var(--azul); }
+  .footer-tag { font-size: 0.75rem; color: #666; letter-spacing: 0.12em; font-weight: 300; margin-bottom: 24px; }
+  .footer-links { display: flex; justify-content: center; gap: 24px; flex-wrap: wrap; margin-bottom: 24px; }
+  .footer-links a { color: #666; text-decoration: none; font-size: 0.82rem; transition: color 0.2s; }
+  .footer-links a:hover { color: var(--ciano); }
+  .footer-copy { font-size: 0.72rem; color: #444; border-top: 1px solid rgba(255,255,255,0.06); padding-top: 24px; margin-top: 8px; }
+  .cmyk-bar {
+    display: flex; height: 4px; margin-bottom: 30px; border-radius: 2px; overflow: hidden;
+  }
+  .cmyk-bar span { flex: 1; }
+
+  /* ─── WHATSAPP FLUTUANTE ─── */
+  .wpp-float {
+    position: fixed; bottom: 28px; right: 28px; z-index: 200;
+    background: #25D366;
+    width: 60px; height: 60px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 6px 24px rgba(37,211,102,0.40);
+    text-decoration: none;
+    animation: pulse-green 2s infinite;
+  }
+  .wpp-float svg { width: 30px; height: 30px; fill: #fff; }
+
+  /* ─── ANIMATIONS ─── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(28px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes float {
+    0%, 100% { transform: translateY(0) translateX(var(--tx, 0)); }
+    50% { transform: translateY(-10px) translateX(var(--tx, 0)); }
+  }
+  @keyframes pulse-green {
+    0%, 100% { box-shadow: 0 6px 24px rgba(37,211,102,0.40); }
+    50% { box-shadow: 0 6px 40px rgba(37,211,102,0.70); }
+  }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 768px) {
+    .hero-inner { grid-template-columns: 1fr; gap: 40px; }
+    .circle-visual { width: 280px; height: 280px; margin: 0 auto; }
+    .hero-visual { order: -1; }
+    .porque-inner { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    .pedido-inner { padding: 30px 24px; }
+    .nav-links a:not(.btn-nav) { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">
+    <div>
+      <div class="mc">MC<span>.</span></div>
+      <small>Visuart Group</small>
+    </div>
+  </div>
+  <div class="nav-links">
+    <a href="#servicos">Serviços</a>
+    <a href="#como-funciona">Como Funciona</a>
+    <a href="#pedido" class="btn-nav">Fazer Pedido</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge">A Solução Ideal para sua Comunicação Visual</div>
+      <h1>
+        Arquivo <span class="destaque">pronto</span><br/>
+        para levar<br/>
+        na <span class="destaque2">gráfica</span>
+      </h1>
+      <p class="hero-sub">
+        Camisa, uniforme, boné, cartão de visita, banner, fachada — você diz o que quer e a gente cria o arquivo profissional para você levar em qualquer estamparia ou gráfica.
+      </p>
+      <div class="hero-tags">
+        <span class="tag">👕 Estamparia</span>
+        <span class="tag">🧵 Bordado</span>
+        <span class="tag">🎽 Uniforme</span>
+        <span class="tag">💼 Cartão de Visita</span>
+        <span class="tag">🖨️ Gráfica</span>
+        <span class="tag">🪧 Banner / Fachada</span>
+      </div>
+      <div class="hero-ctas">
+        <a href="#pedido" class="btn-primary">Fazer Meu Pedido</a>
+        <a href="https://wa.me/5511920194995?text=Ol%C3%A1%2C+quero+fazer+um+arquivo+para+estamparia" target="_blank" class="btn-wpp">
+          <svg class="wpp-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="circle-visual">
+        <div class="circle-bg"></div>
+        <div class="circle-inner">
+          <div class="brand-logo-big">MC<span>.</span></div>
+          <div class="brand-sub-big">Visuart Group</div>
+          <div class="cmyk-dots">
+            <span style="background:var(--ciano)"></span>
+            <span style="background:var(--magenta)"></span>
+            <span style="background:var(--amarelo)"></span>
+            <span style="background:var(--preto)"></span>
+          </div>
+        </div>
+        <div class="floating-icon fi1">🎽</div>
+        <div class="floating-icon fi2">🖨️</div>
+        <div class="floating-icon fi3">💼</div>
+        <div class="floating-icon fi4">🪧</div>
+        <div class="floating-icon fi5">🧢</div>
+        <div class="floating-icon fi6">✏️</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section class="como" id="como-funciona">
+  <div style="max-width:1100px;margin:0 auto;">
+    <span class="section-label">Simples assim</span>
+    <div class="section-title">Como funciona o processo?</div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <span class="step-icon">📝</span>
+        <h3>Você nos conta o que precisa</h3>
+        <p>Nos diga o produto (camisa, boné, cartão...), a empresa ou ideia, e qualquer referência que tiver — logo, foto, texto.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <span class="step-icon">🎨</span>
+        <h3>A gente cria o arquivo</h3>
+        <p>Desenvolvemos o arquivo profissional nos formatos exigidos pela gráfica: AI, EPS, PDF, PNG em alta resolução.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <span class="step-icon">✅</span>
+        <h3>Você aprova e recebe</h3>
+        <p>Enviamos para sua aprovação. Ajustes incluídos. Quando estiver perfeito, entregamos todos os arquivos prontos.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">04</div>
+        <span class="step-icon">🏭</span>
+        <h3>Leve na gráfica ou estamparia</h3>
+        <p>Você vai direto à estamparia, bordadeira ou gráfica com o arquivo na mão. Eles já sabem o que fazer.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="servicos" id="servicos">
+  <div style="max-width:1100px;margin:0 auto;">
+    <span class="section-label">O que fazemos</span>
+    <div class="section-title-dark">Arquivos para tudo que você quiser materializar</div>
+    <div class="servicos-grid">
+      <div class="card">
+        <span class="card-icon">👕</span>
+        <h3>Estamparia</h3>
+        <p>Camisetas, moletons, uniformes. Arquivo vetorial pronto para serigrafia, sublimação ou DTF.</p>
+        <a class="card-btn" href="https://wa.me/5511920194995?text=Ol%C3%A1!+Quero+solicitar+arte+para+Estamparia+(camiseta%2C+uniforme%2C+moletom)." target="_blank">📲 Solicitar</a>
+      </div>
+      <div class="card">
+        <span class="card-icon">🧵</span>
+        <h3>Bordado</h3>
+        <p>Logos e arte no formato certo para máquinas de bordar. Uniformes, bonés e toucas.</p>
+        <a class="card-btn" href="https://wa.me/5511920194995?text=Ol%C3%A1!+Quero+solicitar+arte+para+Bordado+(uniforme%2C+bon%C3%A9%2C+touca)." target="_blank">📲 Solicitar</a>
+      </div>
+      <div class="card">
+        <span class="card-icon">💼</span>
+        <h3>Cartão de Visita</h3>
+        <p>Layout profissional frente e verso, no padrão de gráficas rápidas e offset.</p>
+        <a class="card-btn" href="https://wa.me/5511920194995?text=Ol%C3%A1!+Quero+solicitar+arte+para+Cart%C3%A3o+de+Visita." target="_blank">📲 Solicitar</a>
+      </div>
+      <div class="card">
+        <span class="card-icon">🪧</span>
+        <h3>Banner & Fachada</h3>
+        <p>Arte em alta resolução para lona, ACM, adesivo ou qualquer tipo de sinalização.</p>
+        <a class="card-btn" href="https://wa.me/5511920194995?text=Ol%C3%A1!+Quero+solicitar+arte+para+Banner+ou+Fachada." target="_blank">📲 Solicitar</a>
+      </div>
+      <div class="card">
+        <span class="card-icon">🧢</span>
+        <h3>Bonés & Acessórios</h3>
+        <p>Arte adaptada para o painel frontal, lateral e traseiro de bonés personalizados.</p>
+        <a class="card-btn" href="https://wa.me/5511920194995?text=Ol%C3%A1!+Quero+solicitar+arte+para+Bon%C3%A9+ou+Acess%C3%B3rio." target="_blank">📲 Solicitar</a>
+      </div>
+      <div class="card">
+        <span class="card-icon">📦</span>
+        <h3>Embalagem & Rótulo</h3>
+        <p>Design de embalagens, rótulos e etiquetas com identidade profissional.</p>
+        <a class="card-btn" href="https://wa.me/5511920194995?text=Ol%C3%A1!+Quero+solicitar+arte+para+Embalagem+ou+R%C3%B3tulo." target="_blank">📲 Solicitar</a>
+      </div>
+      <div class="card">
+        <span class="card-icon">🖋️</span>
+        <h3>Logo & Identidade</h3>
+        <p>Criação ou vetorização de logomarca. Entrega em todos os formatos necessários.</p>
+        <a class="card-btn" href="https://wa.me/5511920194995?text=Ol%C3%A1!+Quero+solicitar+cria%C3%A7%C3%A3o+de+Logo+ou+Identidade+Visual." target="_blank">📲 Solicitar</a>
+      </div>
+      <div class="card">
+        <span class="card-icon">📱</span>
+        <h3>Posts & Digital</h3>
+        <p>Artes para redes sociais, apresentações e materiais digitais da empresa.</p>
+        <a class="card-btn" href="https://wa.me/5511920194995?text=Ol%C3%A1!+Quero+solicitar+arte+para+Posts+e+materiais+digitais." target="_blank">📲 Solicitar</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- POR QUÊ NÓS -->
+<section class="porque">
+  <div class="porque-inner">
+    <div>
+      <span class="section-label" style="color:var(--azul)">Por que escolher a MC Visuart</span>
+      <div class="section-title-dark" style="margin-bottom:32px;">Não é só arquivo.<br/>É comunicação visual<br/>feita do jeito certo.</div>
+      <ul class="porque-list">
+        <li>
+          <div class="check-icon">✓</div>
+          <div>
+            <strong>Arquivo pronto para qualquer gráfica</strong>
+            <span>Entregamos no formato que a sua estamparia ou gráfica pede. Sem dor de cabeça, sem rejeição de arquivo.</span>
+          </div>
+        </li>
+        <li>
+          <div class="check-icon">✓</div>
+          <div>
+            <strong>Atendimento rápido via WhatsApp</strong>
+            <span>Sem formulário complicado. Manda a ideia no WhatsApp e a gente já começa.</span>
+          </div>
+        </li>
+        <li>
+          <div class="check-icon">✓</div>
+          <div>
+            <strong>Revisões incluídas</strong>
+            <span>Não fica satisfeito? A gente ajusta até ficar do jeito que você quer.</span>
+          </div>
+        </li>
+        <li>
+          <div class="check-icon">✓</div>
+          <div>
+            <strong>Para empresa ou pessoa física</strong>
+            <span>Tanto faz se você é uma empresa ou está pedindo para você mesmo. Atendemos todo mundo.</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <div class="stat-box">
+      <div class="stat">
+        <span class="stat-num">100%</span>
+        <span class="stat-label">Vetorial e em alta resolução</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">AI · EPS</span>
+        <span class="stat-label">PDF · PNG · PSD · CDR</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">24–48h</span>
+        <span class="stat-label">Prazo médio de entrega</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">∞</span>
+        <span class="stat-label">Revisões até aprovar</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORMULÁRIO DE PEDIDO -->
+<section class="pedido" id="pedido">
+  <div class="pedido-inner">
+    <h2>Faça seu pedido</h2>
+    <p>Preencha abaixo e entraremos em contato rapidamente pelo WhatsApp.</p>
+    <div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="nome">Seu nome</label>
+          <input type="text" id="nome" placeholder="Ex: João Silva"/>
+        </div>
+        <div class="form-group">
+          <label for="wpp">WhatsApp</label>
+          <input type="tel" id="wpp" placeholder="(11) 99999-9999"/>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="tipo">Tipo de arquivo / produto</label>
+        <select id="tipo">
+          <option value="">Selecione…</option>
+          <option>Camisa / Uniforme (estamparia)</option>
+          <option>Boné (bordado ou estampa)</option>
+          <option>Cartão de Visita</option>
+          <option>Banner / Fachada</option>
+          <option>Logo / Identidade Visual</option>
+          <option>Embalagem / Rótulo</option>
+          <option>Post para redes sociais</option>
+          <option>Outro</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="descricao">Descreva o que você precisa</label>
+        <textarea id="descricao" placeholder="Ex: Preciso de um arquivo para estampar a camisa da minha empresa. Temos o logo mas precisamos de um arquivo vetor para levar na estamparia..."></textarea>
+      </div>
+      <button class="btn-submit" onclick="enviarWpp()">
+        📲 Enviar pelo WhatsApp
+      </button>
+      <p class="form-note">Ao enviar, você será redirecionado para o nosso WhatsApp com seu pedido já preenchido.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="cmyk-bar">
+    <span style="background:var(--ciano)"></span>
+    <span style="background:var(--magenta)"></span>
+    <span style="background:var(--amarelo)"></span>
+    <span style="background:var(--preto);border-right:1px solid #333"></span>
+  </div>
+  <div class="footer-logo">MC<span>.</span>Visuart</div>
+  <div class="footer-tag">A Solução Ideal para sua Comunicação Visual</div>
+  <div class="footer-links">
+    <a href="#servicos">Serviços</a>
+    <a href="#como-funciona">Como Funciona</a>
+    <a href="#pedido">Pedido</a>
+    <a href="https://wa.me/5511920194995" target="_blank">WhatsApp</a>
+    <a href="/cdn-cgi/l/email-protection#076a64716e747266757329607568727747606a666e6b2964686a"><span class="__cf_email__" data-cfemail="abc6c8ddc2d8decad9df85ccd9c4dedbebccc6cac2c785c8c4c6">[email&#160;protected]</span></a>
+  </div>
+  <div class="footer-copy">© 2025 MC Visuart Group · Todos os direitos reservados</div>
+</footer>
+
+<!-- WhatsApp flutuante -->
+<a class="wpp-float" href="https://wa.me/5511920194995?text=Ol%C3%A1%2C+quero+fazer+um+arquivo+para+estamparia" target="_blank" title="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+function enviarWpp() {
+  const nome = document.getElementById('nome').value.trim();
+  const wpp = document.getElementById('wpp').value.trim();
+  const tipo = document.getElementById('tipo').value;
+  const desc = document.getElementById('descricao').value.trim();
+
+  if (!nome || !wpp || !tipo || !desc) {
+    alert('Por favor, preencha todos os campos antes de enviar.');
+    return;
+  }
+
+  const msg
